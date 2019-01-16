@@ -1,0 +1,26 @@
+In order to avoid several possible issues during the setup, it is highly recommended to work on Linux.\
+If you are not on Linux, you can create a virtual machine, otherwise you can directly jump [here](https://github.com/lt-scuolalavoro/suit#2-install-gcc-libmysqlclient-and-git).
+### 1. Set the virtual machine up 
+Chose beetween these two virtualization software:
+* [Virtual Box]() - Recommended for high perfomance computers (Intel i7 processors).
+* [VMWare](https://github.com/lt-scuolalavoro/suit/wiki/_new#environment-setup---vmware) - Recommended for medium-low performance computers (Intel i5 processors or lower).
+
+##### Now you should open this readme file in your virtual machine, so you can easily click on the links or copy and paste the commands.
+
+### 2. Install gcc, libmysqlclient and git
+In the Ubuntu terminal:
+```
+sudo apt install gcc libmysqlclient-dev git
+```
+### 3. Install LAMP
+__Install LAMP by using the following command in the terminal:__
+```
+sudo apt install apache2 ; sudo apt install mysql-server ; sudo apt install php-pear php-fpm php-dev php-zip php-curl php-xmlrpc php-gd php-mysql php-mbstring php-xml libapache2-mod-php 
+```
+
+__Enable the services:__
+```
+sudo systemctl enable mysql apache2
+```
+### 4. Install your favorite editor/IDE
+You can find the most popular editors in the **Ubuntu Software Center**.
