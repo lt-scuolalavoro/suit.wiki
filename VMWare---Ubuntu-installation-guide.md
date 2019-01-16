@@ -1,6 +1,6 @@
 ### Download required resources
 1. Download and install [VMWare](https://www.vmware.com/go/downloadworkstationplayer).
-2. Download [Ubuntu](https://www.ubuntu.com/download/desktop) or [Lubuntu](https://lubuntu.net/downloads/).
+2. Download [Ubuntu](https://www.ubuntu.com/download/desktop) or [Lubuntu](https://lubuntu.net/downloads/) (for lower performance computers).
 ### Create the virtual machine
 1. Open VMWare and click Player -> File -> New Virtual Machine. A new window will come out.
 2. Select "Installer disc image file (ISO)" and click on "browse".
