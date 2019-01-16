@@ -23,4 +23,9 @@ __Enable the services:__
 sudo systemctl enable mysql apache2
 ```
 ### 4. Install your favorite editor/IDE
-You can find the most popular editors in the **Ubuntu Software Center**.
+Suggested editors:
+* [Visual Studio Code](https://snapcraft.io/vscode) - Nice git integration
+* [Sublime Text](https://snapcraft.io/sublime-text)
+
+IDEs:
+* [Eclipse](https://snapcraft.io/eclipse)
