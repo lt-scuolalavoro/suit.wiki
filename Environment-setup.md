@@ -3,7 +3,7 @@ If you are not on Linux, you can create a virtual machine, otherwise you can dir
 ### 1. Set the virtual machine up 
 Chose between these two virtualization softwares:
 * [Virtual Box](https://github.com/lt-scuolalavoro/suit/wiki/Virtual-Box---Ubuntu-Installation-guide) - Recommended for high perfomance computers (Intel i7 processors).
-* [VMWare](https://github.com/lt-scuolalavoro/suit/wiki/VMWare---Ubuntu-installation-guide/) - Recommended for medium-low performance computers (Intel i5 processors or lower).
+* [VMware](https://github.com/lt-scuolalavoro/suit/wiki/VMWare---Ubuntu-installation-guide/) - Recommended for medium-low performance computers (Intel i5 processors or lower).
 
 ##### Now you should open this readme file in your virtual machine, so you can easily click on the links or copy and paste the commands.
 
