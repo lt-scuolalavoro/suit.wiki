@@ -1,6 +1,6 @@
 #### Download required resources
 1. Download and install [Virtual Box](https://www.virtualbox.org/wiki/Downloads).
-2. Download [Ubuntu ISO](https://www.ubuntu.com/download/desktop).
+2. Download [Ubuntu](https://www.ubuntu.com/download/desktop).
 #### Create the virtual machine
 1. Open VirtualBox and click New. A new window will come out.
 3. In the name field type "Ubuntu".
