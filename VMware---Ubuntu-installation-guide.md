@@ -1,8 +1,8 @@
 ### Download required resources
-1. Download and install [VMWare](https://www.vmware.com/go/downloadworkstationplayer).
+1. Download and install [VMware](https://www.vmware.com/go/downloadworkstationplayer).
 2. Download [Ubuntu](https://www.ubuntu.com/download/desktop) or [Lubuntu](https://lubuntu.net/downloads/) (for lower performance computers).
 ### Create the virtual machine
-1. Open VMWare and click Player -> File -> New Virtual Machine. A new window will come out.
+1. Open VMware and click Player -> File -> New Virtual Machine. A new window will come out.
 2. Select "Installer disc image file (ISO)" and click on "browse".
 3. Pick the ISO previously downloaded.
 4. Choose "Linux" as Guest operating system and "Ubuntu (64-bit)" as Version.
