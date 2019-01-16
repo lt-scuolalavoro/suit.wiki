@@ -1,4 +1,4 @@
 This app will keep track of all the __HR__ components of the company, storing in a database name, surname, birth date and some other basic informations of the candidate.
 
 ## Index
-* [Environment setup](https://github.com/lt-scuolalavoro/suit#environment-setup)
+* [Environment setup](https://github.com/lt-scuolalavoro/suit/wiki/Environment-setup)
