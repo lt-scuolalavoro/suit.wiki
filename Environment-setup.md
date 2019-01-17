@@ -1,5 +1,5 @@
 In order to avoid several possible issues during the setup, it is highly recommended to work on Linux.\
-If you are not on Linux, you can create a virtual machine, otherwise you can directly jump [here](https://github.com/lt-scuolalavoro/suit#2-install-gcc-libmysqlclient-and-git).
+If you are not on Linux, you can create a virtual machine, otherwise you can directly jump [here](https://github.com/lt-scuolalavoro/suit/wiki/Environment-setup/_edit#2-install-gcc-libmysqlclient-and-git).
 ### 1. Set the virtual machine up 
 Chose between these two virtualization softwares:
 * [Virtual Box](https://github.com/lt-scuolalavoro/suit/wiki/Virtual-Box---Ubuntu-Installation-guide) - Recommended for high perfomance computers (Intel i7 processors).
