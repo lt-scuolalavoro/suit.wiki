@@ -33,7 +33,7 @@ echo "Alias /suit \"/home/$USER/suit/www\"
       AllowOverride None
       Require all granted
       AddHandler cgi-script .cgi
-   </Directory>" | sudo tee /etc/apache2/conf-available/suit.conf && sudo a2enconf suit && sudo systemctl reload apache2
+   </Directory>" | sudo tee /etc/apache2/conf-available/suit.conf && sudo a2enconf suit && sudo a2enmod cgi && sudo systemctl reload apache2
 ```
 It creates the configuration file with the Alias and Directory settings, enables the site and reloads Apache.
 ### 5. Install your favorite editor/IDE
