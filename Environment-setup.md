@@ -17,12 +17,23 @@ __Install LAMP by using the following command in the terminal:__
 ```
 sudo apt install apache2 ; sudo apt install mysql-server ; sudo apt install php-pear php-fpm php-dev php-zip php-curl php-xmlrpc php-gd php-mysql php-mbstring php-xml libapache2-mod-php 
 ```
-
 __Enable the services:__
 ```
 sudo systemctl enable mysql apache2
 ```
-### 4. Install your favorite editor/IDE
+### 4. Configure the site
+__Configure the site by using the following command in the terminal:__
+```
+echo "Alias /suit \"/home/$USER/suit/www\"
+  
+   <Directory \"/home/$USER/suit/www\">
+      Options Indexes FollowSymLinks
+      AllowOverride None
+      Require all granted
+   </Directory>" | sudo tee /etc/apache2/conf-available/suit.conf && sudo a2enconf suit && sudo systemctl reload apache2
+```
+It creates the configuration file with the Alias and Directory settings, enables the site and reloads Apache.
+### 5. Install your favorite editor/IDE
 Suggested editors:
 * [Visual Studio Code](https://snapcraft.io/vscode) - Nice git integration
 * [Sublime Text](https://snapcraft.io/sublime-text)
