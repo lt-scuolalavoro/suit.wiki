@@ -29,9 +29,10 @@ __Configure the site by using the following command in the terminal:__
 echo "Alias /suit \"/home/$USER/suit/www\"
   
    <Directory \"/home/$USER/suit/www\">
-      Options Indexes FollowSymLinks
+      Options Indexes FollowSymLinks ExecCGI
       AllowOverride None
       Require all granted
+      AddHandler cgi-script .cgi
    </Directory>" | sudo tee /etc/apache2/conf-available/suit.conf && sudo a2enconf suit && sudo systemctl reload apache2
 ```
 It creates the configuration file with the Alias and Directory settings, enables the site and reloads Apache.
