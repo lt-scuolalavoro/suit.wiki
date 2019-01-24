@@ -22,6 +22,8 @@ __Enable the services:__
 sudo systemctl enable mysql apache2
 ```
 ### 4. Configure the site
+__Clone the repository:__ Click [here](https://github.com/lt-scuolalavoro/suit#clone-the-repository)
+
 __Configure the site by using the following command in the terminal:__
 ```
 echo "Alias /suit \"/home/$USER/suit/www\"
