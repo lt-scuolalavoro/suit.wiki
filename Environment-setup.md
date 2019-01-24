@@ -36,7 +36,12 @@ echo "Alias /suit \"/home/$USER/suit/www\"
    </Directory>" | sudo tee /etc/apache2/conf-available/suit.conf && sudo a2enconf suit && sudo a2enmod cgi && sudo systemctl reload apache2
 ```
 It creates the configuration file with the Alias and Directory settings, enables the site and reloads Apache.
-### 5. Install your favorite editor/IDE
+### 5. Set the database up
+Move to suit directory and run this command in the terminal:
+```
+sudo bin/setupDb.exe
+```
+### 6. Install your favorite editor/IDE
 Suggested editors:
 * [Visual Studio Code](https://snapcraft.io/vscode) - Nice git integration
 * [Sublime Text](https://snapcraft.io/sublime-text)
