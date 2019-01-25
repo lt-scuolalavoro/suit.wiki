@@ -41,6 +41,12 @@ Move to suit directory and run this command in the terminal:
 ```
 sudo bin/setupDb.exe
 ```
+Set the password to empty with these commands:
+```
+sudo mysql
+
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '';
+```
 ### 6. Install your favorite editor/IDE
 Suggested editors:
 * [Visual Studio Code](https://snapcraft.io/vscode) - Nice git integration
