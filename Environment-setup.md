@@ -44,7 +44,8 @@ sudo bin/setupDb.exe
 Remove mysql password with these commands:
 ```
 sudo mysql
-
+```
+```
 ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '';
 ```
 ### 6. Install your favorite editor/IDE
