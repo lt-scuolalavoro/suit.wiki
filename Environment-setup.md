@@ -33,7 +33,7 @@ echo "Alias /suit \"/home/$USER/suit/www\"
       AllowOverride None
       Require all granted
       AddHandler cgi-script .cgi
-   </Directory>" | sudo tee /etc/apache2/conf-available/suit.conf && sudo a2enconf suit && sudo a2enmod cgi && sudo systemctl reload apache2
+   </Directory>" | sudo tee /etc/apache2/conf-available/suit.conf && sudo a2enconf suit && sudo a2enmod cgi && sudo systemctl reload apache2 && sudo systemctl restart apache2
 ```
 It creates the configuration file with the Alias and Directory settings, enables the site and reloads Apache.
 ### 5. Set the database up
@@ -42,9 +42,11 @@ Move to suit directory and run this command in the terminal:
 sudo bin/setupDb.exe
 ```
 Remove mysql password with these commands:
+Enter mysql client with:
 ```
 sudo mysql
 ```
+After entering the client, execute the following query:
 ```
 ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '';
 ```
