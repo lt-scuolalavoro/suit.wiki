@@ -41,7 +41,7 @@ Move to suit directory and run this command in the terminal:
 ```
 sudo bin/setupDb.exe
 ```
-Remove mysql password with these commands:
+Remove mysql password with these commands:\
 Enter mysql client with:
 ```
 sudo mysql
