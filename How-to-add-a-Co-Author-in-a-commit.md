@@ -4,7 +4,7 @@ To add a co-author in a commit you need to follow this steps :
 * Add the changes to the commit with `git add .` or `git add namefile`
 * Now create the commit and add after the title 2 spaceline and add `Co-authored-by: name <name@example.com>`
   
-  **Remember to close the double quote**
+  **Remember to close the quote**
 * Push commit
 
 ### Example
