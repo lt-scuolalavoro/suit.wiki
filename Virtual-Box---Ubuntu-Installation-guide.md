@@ -14,6 +14,6 @@
 1. Install Guest Addition : 
 
   * Start the virtual machine;
-  * In the top menù bar click on 'Devices > Install Guest Addition' and continue and finish the installation
+  * In the top menù bar click on 'Devices > Install Guest Additions' and continue and finish the installation
 
 _You can leave the default values for the options not mentioned in these steps._
