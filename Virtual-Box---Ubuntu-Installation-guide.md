@@ -14,13 +14,13 @@
 ### Optional
 1. Install Guest Addition : 
 
-  * Start the virtual machine;
-  * In the top menù bar click on 'Devices > Install Guest Additions' and continue and finish the installation
+    * Start the virtual machine;
+    * In the top menù bar click on 'Devices > Install Guest Additions' and continue and finish the installation
 
 1. How to transfer/copy/paste things from pc to VirtualBox and vice versa_
 	
-  * Start the virtual machine;
-  * In the top menù bar click on 'Devices > Shared notes > (we recommend two-way)'
-  * In the top menù bar click on 'Devices > Drag and drop > (we recommend two-way)'
+    * Start the virtual machine;
+    * In the top menù bar click on 'Devices > Shared notes > (we recommend two-way)'
+    * In the top menù bar click on 'Devices > Drag and drop > (we recommend two-way)'
 
 _You can leave the default values for the options not mentioned in these steps._
