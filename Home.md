@@ -4,3 +4,4 @@ This app will keep track of all the __HR__ components of the company, storing in
 ## Index
 * [Environment setup](https://github.com/lt-scuolalavoro/suit/wiki/Environment-setup)
 * [How to create a commit with multiple author](https://github.com/lt-scuolalavoro/suit/wiki/How-to-add-a-Co-Author-in-a-commit)
+* [How to fix "Apache2 invalid directory" issue](https://github.com/lt-scuolalavoro/suit/wiki/How-to-fix-%22Apache2-invalid-directory%22-issue)
