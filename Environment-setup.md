@@ -1,4 +1,4 @@
-*Note: This guide works for Ubuntu only.*
+*Note: This guide is for Ubuntu only.*
 ### 1. Set the virtual machine up 
 Chose between these two virtualization softwares:
 * [Virtual Box](https://github.com/lt-scuolalavoro/suit/wiki/Virtual-Box---Ubuntu-Installation-guide) - Recommended for high perfomance computers (Intel i7 processors).
