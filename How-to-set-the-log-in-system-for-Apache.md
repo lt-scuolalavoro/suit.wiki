@@ -39,6 +39,7 @@ Now, in the "\<Directory\>" section, you have to replace all the "AllowOverride 
     Require all granted
 </Directory>
 ```
+Remember to save the changes by typing <b>CTRL+X</b> to exit from nano, <b>y</b> to save and then <b>enter</b>.<br>
 Now, type the following command:
 ```
 echo "AuthType Basic
