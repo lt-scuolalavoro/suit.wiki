@@ -47,7 +47,11 @@ AuthName \"Restricted Content\"
 AuthUserFile /etc/apache2/.htpasswd
 Require valid-user" | sudo tee ~/suit/www/new/.htaccess
 ```
-This will create a file into the Suit directory that allows the Apache server to show up the log-in system.
+This will create a file into the Suit directory that allows the Apache server to show up the log-in system.<br>
+Now, restart the Apache server by typing this command in the terminal:
+```
+systemctl restart apache2
+```
 ## Test the log-in system
 In your browser, go to <b>localhost/suit/new/home.html</b> and you'll see a screen like this:<br><br>
 ![](https://assets.digitalocean.com/articles/apache_password_1404/password_prompt.png)
