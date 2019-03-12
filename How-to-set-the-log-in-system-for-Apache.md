@@ -6,7 +6,7 @@ sudo apt-get update
 sudo apt-get install apache2 apache2-utils
 ```
 ## Create the Password File
-The first time we use this utility, we need to add the -c option to create the specified file. We specify a username (admin is recommended) at the end of the command to create a new entry within the file:
+You have to specify a username (<b>admin</b> is recommended) at the end of the command to create a new entry within the file:
 ```
 sudo htpasswd -c /etc/apache2/.htpasswd admin
 ```
@@ -32,7 +32,7 @@ Type the following command in the terminal:
 ```
 sudo nano /etc/apache2/apache2.conf
 ```
-Now, in the "\<Directory\>" section, you have to replace all the "AllowOverride <b>None</b>" with "AllowOverride <b>All</b>". Then, always in the "\<Directory\>" section, add this piece of text (Be careful to insert <b>your</b> Linux username):
+Now, in the "\<Directory\>" section, you have to replace all the "AllowOverride <b>None</b>" with "AllowOverride <b>All</b>". Then, always in the "\<Directory\>" section, add this piece of text (be careful to insert <b>your</b> Linux username):
 ```
 <Directory /home/YOURUSERNAME/suit/www/new/>
     AllowOverride All
