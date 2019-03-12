@@ -80,6 +80,7 @@ Now, you have to modify some entries. The arrows show the rows you have to modif
     </VirtualHost>
 </IfModule>
 ```
+Remember to save the changes by typing <b>CTRL+X</b> to exit from nano, <b>y</b> to save and then <b>enter</b>.
 ## Activate the SSL Virtual Host
 Type these commands:
 ```
@@ -87,4 +88,4 @@ sudo a2ensite default-ssl.conf
 sudo service apache2 restart
 ```
 ## Test your Setup
-On your browser, go to <b>https:\\localhost\home.html</b>. You will get a warning that your browser cannot verify the identity of your server because it has not been signed by one of the certificate authorities that it trusts. Since this is expected, you can hit the "Proceed anyway" button or whatever similar option you have in your browser.
+On your browser, go to <b>https://localhost/suit/new/home.html</b>. You will get a warning that your browser cannot verify the identity of your server because it has not been signed by one of the certificate authorities that it trusts. Since this is expected, you can hit the "Proceed anyway" button or whatever similar option you have in your browser.
