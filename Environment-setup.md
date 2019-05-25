@@ -39,7 +39,7 @@ It creates the configuration file with the Alias and Directory settings, enables
 ### 5. Set the database up
 Move to suit directory and run this command in the terminal:
 ```
-sudo bin/setupDb.exe
+./db_update.sh
 ```
 Remove mysql password with these commands:\
 Enter mysql client with:
